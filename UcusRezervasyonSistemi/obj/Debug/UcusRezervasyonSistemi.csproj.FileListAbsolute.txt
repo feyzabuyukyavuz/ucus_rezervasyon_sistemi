@@ -1,0 +1,9 @@
+C:\Users\feyza\OneDrive\Desktop\222701049_feyza_buyukyavuz_etkinlik1 (3)\222701049_FEYZA_BUYUKYAVUZ_ETKİNLİK1\UcusRezervasyonSistemi\bin\Debug\UcusRezervasyonSistemi.exe.config
+C:\Users\feyza\OneDrive\Desktop\222701049_feyza_buyukyavuz_etkinlik1 (3)\222701049_FEYZA_BUYUKYAVUZ_ETKİNLİK1\UcusRezervasyonSistemi\bin\Debug\UcusRezervasyonSistemi.exe
+C:\Users\feyza\OneDrive\Desktop\222701049_feyza_buyukyavuz_etkinlik1 (3)\222701049_FEYZA_BUYUKYAVUZ_ETKİNLİK1\UcusRezervasyonSistemi\bin\Debug\UcusRezervasyonSistemi.pdb
+C:\Users\feyza\OneDrive\Desktop\222701049_feyza_buyukyavuz_etkinlik1 (3)\222701049_FEYZA_BUYUKYAVUZ_ETKİNLİK1\UcusRezervasyonSistemi\obj\Debug\UcusRezervasyonSistemi.csproj.AssemblyReference.cache
+C:\Users\feyza\OneDrive\Desktop\222701049_feyza_buyukyavuz_etkinlik1 (3)\222701049_FEYZA_BUYUKYAVUZ_ETKİNLİK1\UcusRezervasyonSistemi\obj\Debug\UcusRezervasyonSistemi.Properties.Resources.resources
+C:\Users\feyza\OneDrive\Desktop\222701049_feyza_buyukyavuz_etkinlik1 (3)\222701049_FEYZA_BUYUKYAVUZ_ETKİNLİK1\UcusRezervasyonSistemi\obj\Debug\UcusRezervasyonSistemi.csproj.GenerateResource.cache
+C:\Users\feyza\OneDrive\Desktop\222701049_feyza_buyukyavuz_etkinlik1 (3)\222701049_FEYZA_BUYUKYAVUZ_ETKİNLİK1\UcusRezervasyonSistemi\obj\Debug\UcusRezervasyonSistemi.csproj.CoreCompileInputs.cache
+C:\Users\feyza\OneDrive\Desktop\222701049_feyza_buyukyavuz_etkinlik1 (3)\222701049_FEYZA_BUYUKYAVUZ_ETKİNLİK1\UcusRezervasyonSistemi\obj\Debug\UcusRezervasyonSistemi.exe
+C:\Users\feyza\OneDrive\Desktop\222701049_feyza_buyukyavuz_etkinlik1 (3)\222701049_FEYZA_BUYUKYAVUZ_ETKİNLİK1\UcusRezervasyonSistemi\obj\Debug\UcusRezervasyonSistemi.pdb
